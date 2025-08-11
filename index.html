@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Homem-Aranha</title>
+</head>
+<body>
+
+    <aside class="menu-lateral">
+
+        <nav class="nav-lateral">
+
+            <button class="card" onclick="navegar('inicio')">
+                <img src="images/homem-aranha.png" alt="tobey">
+                <span class="nome">Homem-Aranha</span>
+            </button>
+
+            <button class="card" onclick="navegar('personagem')">
+                <img src="images/h-a-personagem.png" alt="tobey">
+                <span class="nome">Personagem/Historia</span>
+            </button>
+
+            <button class="card" onclick="navegar('tobey-maguire')">
+                <img src="images/tobey2-botao.png" alt="tobey">
+                <span class="nome">Tobey Maguire</span>
+            </button>
+
+            <button class="card" onclick="navegar('andrew-garfield')">
+                <img src="images/andrew-botao.png" alt="andrew">
+                <span class="nome">Andrew Garfield</span>
+            </button>
+
+            <button class="card" onclick="navegar('tom-holland')">
+                <img src="images/tom-botao.png" alt="tom">
+                <span class="nome">Tom Holland</span>
+            </button>
+
+        </nav>
+
+    </aside>
+
+    <main class="container-telas">
+
+        <section id="inicio" class="tela inicio ativa">
+
+            <img class="img-inicio" src="images/img-fundo-inicio.png" alt="fundo-inicio">
+
+            <div class="container-inicio tela-inicial hidden">
+
+                <img class="delay1 hidden" src="images/aranha-tobey.png" alt="aranha-tobey">
+                <img class="delay2 hidden" src="images/aranha-tom.png" alt="aranha-tom">
+                <img class="delay3 hidden" src="images/aranha-andrew.png" alt="aranha-andrew">
+
+            </div>
+
+            <div>
+
+                <h5>HOMEM ARANHA</h5>
+
+            </div>
+
+        </section>
+
+        <section id="personagem" class="tela">
+
+            <img class="img-historia" src="images/img-historia.png" alt="personagem">
+
+            <div class="container-historia">
+
+                <aside class="menu-lateral-historia">
+                    <button class="delay4 hidden" onclick="mostrarConteudo('historia')">Criação</button>
+                    <button class="delay5 hidden" onclick="mostrarConteudo('conteudo-personagem')">Identidade e Origem</button>
+                    <button class="delay6 hidden" onclick="mostrarConteudo('quadrinhos')">Quadrinhos e fases</button>
+                    <button class="delay7 hidden" onclick="mostrarConteudo('poderes')">Poderes e habilidades</button>
+                    <button class="delay8 hidden" onclick="mostrarConteudo('interesses')">Interesses amorosos</button>
+                    <button class="delay9 hidden" onclick="mostrarConteudo('juntos')">Família e aliados</button>
+                    <button class="delay10 hidden" onclick="mostrarConteudo('viloes')">Principais vilões</button>
+                    <button class="delay11 hidden" onclick="mostrarConteudo('filmes')">Filmes famosos</button>
+                    <button class="delay12 hidden" onclick="mostrarConteudo('multiverso')">Multiverso Aranha</button>
+                </aside>
+
+                <div class="sobre delay13 hidden" id="conteudo-sobre">
+
+                    <section id="historia" class="conteudo-sobre ativo"> 
+
+                        <div class="titulo">
+
+                            <h1>Homem Aranha - Criação</h1>
+
+                        </div>
+                        
+                        <ul>
+                            <li><b>Criadores <span><i class="bi bi-chevron-double-right"></i></i></span></b> Stan Lee (roteiro) e Steve Ditko (arte)</li>
+
+                            <li><b>Editora <span><i class="bi bi-chevron-double-right"></i></span></b> Marvel Comics</li>
+
+                            <li><b>Primeira aparição <span><i class="bi bi-chevron-double-right"></i></span></b> Amazing Fantasy #15 — agosto de 1962</li>
+
+                            <li><b>Contexto da criação <span><i class="bi bi-chevron-double-right"></i></span></b> Stan Lee queria criar um super-herói adolescente com problemas reais (grana, escola, romance), algo raro nos quadrinhos da época. Ele se inspirou em adolescentes leitores que se identificariam com um personagem “gente como a gente”. Ditko criou o visual icônico com a máscara, o uniforme vermelho e azul e a teia.</li>
+                        </ul>
+
+                    </section>
+
+                    <section id="conteudo-personagem" class="conteudo-sobre">
+                        <h1>Identidade e Origem</h1>
+
+                        <ul>
+
+                            <li><b>Nome verdadeiro <span><i class="bi bi-chevron-double-right"></i></span></b> Peter Benjamin Parker</li>
+
+                            <li><b>Origem <span><i class="bi bi-chevron-double-right"></i></span></b> Adolescente órfão criado pelos tios Ben e May Parker, em Nova York (bairro do Queens).</li>
+
+                            <ul>
+
+                                <li>Historia de Origem <span><i class="bi bi-chevron-double-right"></i></span></li>
+
+                                <p>Peter foi picado por uma aranha radioativa durante uma visita a uma feira de ciências.
+
+                                Ganhou superpoderes: força sobre-humana, agilidade, reflexos aguçados, capacidade de escalar paredes e o "sentido aranha". Inicialmente usou os poderes por fama e dinheiro como lutador mascarado. Deixou um ladrão escapar por egoísmo, e esse ladrão acabou assassinando seu tio Ben. Após isso, Peter adota o lema: “Com grandes poderes vêm grandes responsabilidades.”</p>
+
+                            </ul>
+
+                        </ul>
+
+                    </section>
+
+                    <section id="quadrinhos" class="conteudo-sobre">
+                        <h1>Quadrinhos</h1>
+
+                        <ul>
+                            
+                            <li><b>Amazing Fantasy #15 <span><i class="bi bi-chevron-double-right"></i></span></b> Primeira aparição.</li>
+
+                            <li><b>The Amazing Spider-Man (1963–1998) <span><i class="bi bi-chevron-double-right"></i></span></b> Série principal por décadas.</li>
+
+                            <li><b>Ultimate Spider-Man (2000–2011) <span><i class="bi bi-chevron-double-right"></i></span></b> Versão moderna com Peter adolescente.</li>
+
+                            <li><b>The Spectacular Spider-Man, Web of Spider-Man, Friendly Neighborhood Spider-Man <span><i class="bi bi-chevron-double-right"></i></span></b></b> Outras revistas paralelas.</li>
+
+                            <li><b>The Superior Spider-Man (2013) <span><i class="bi bi-chevron-double-right"></i></span></b></b> Quando o Dr. Octopus assume o corpo de Peter.</li>
+
+                            <li><b>Spider-Verse <span><i class="bi bi-chevron-double-right"></i></span></b></b> Reunião de múltiplas versões do Homem-Aranha do multiverso.</li>
+
+                            <li><b>Miles Morales: Ultimate Spider-Man <span><i class="bi bi-chevron-double-right"></i></span></b></b> Mostra outro Aranha do universo Ultimate.</li>
+
+                        </ul>
+
+                    </section>
+
+                    <section id="poderes" class="conteudo-sobre">
+
+                        <h1>PODERES</h1>
+
+                        <ul>
+
+                            <li><b>Força sobre-humana</b></li>
+                            <li><b>Reflexos e agilidade aumentados</b></li>
+                            <li><b>Sentido Aranha (detecta perigo)</b></li>
+                            <li><b>Capacidade de escalar paredes</b></li>
+                            <li><b>Intelecto brilhante (inventou os lançadores de teia)</b></li>
+                            <li><b>Habilidades acrobáticas e de luta</b></li>
+
+                        </ul>
+
+
+                    </section>
+
+                    <section id="interesses" class="conteudo-sobre">
+                        <h1>Interesses Amorosos</h1>
+
+                            <ul>
+                                <li><b>Gwen Stacy <span><i class="bi bi-chevron-double-right"></i></span></b> Primeira namorada séria de Peter nos quadrinhos. Sua morte impactou profundamente o herói.</li>
+        
+                                <li><b>Mary Jane Watson <span><i class="bi bi-chevron-double-right"></i></span></b> Uma das parceiras mais icônicas de Peter. Casamento, separações e reencontros fazem parte da história dos dois.</li>
+        
+                                <li><b>Felicia Hardy (Gata Negra) <span><i class="bi bi-chevron-double-right"></i></span></b> Relacionamento conturbado, já que ela se apaixona pelo Homem-Aranha, mas não por Peter Parker.</li>
+        
+                                <li><b>Liz Allan, Betty Brant e Carlie Cooper <span><i class="bi bi-chevron-double-right"></i></span></b> Outros romances de Peter em diferentes fases das HQs.</li>
+                            </ul>
+                    </section>
+
+
+                    <section id="juntos" class="conteudo-sobre">
+                        <h1>Família e Aliados</h1>
+
+                            <ul>
+                                <li><b>Tia May <span><i class="bi bi-chevron-double-right"></i></span></b> Figura materna fundamental na vida de Peter, símbolo de amor e sabedoria.</li>
+                            
+                                <li><b>Tio Ben <span><i class="bi bi-chevron-double-right"></i></span></b> Sua morte foi o gatilho para Peter se tornar o Homem-Aranha. Criador do lema "Com grandes poderes vêm grandes responsabilidades".</li>
+                            
+                                <li><b>Harry Osborn <span><i class="bi bi-chevron-double-right"></i></span></b> Melhor amigo de Peter (em muitas versões), com quem teve altos e baixos, inclusive confrontos trágicos.</li>
+                            
+                                <li><b>Johnny Storm (Tocha Humana) <span><i class="bi bi-chevron-double-right"></i></span></b> Amigo próximo com quem Peter tem uma amizade competitiva e divertida.</li>
+                            
+                                <li><b>Outros aliados <span><i class="bi bi-chevron-double-right"></i></span></b> Capitão América, Demolidor, Doutor Estranho, Miles Morales, entre outros heróis do universo Marvel.</li>
+                            </ul>
+
+                    </section>
+
+
+                    <section id="viloes" class="conteudo-sobre">
+                        <h1>Principais Vilões</h1>
+
+                            <ul>
+                                <li><b>Duende Verde (Norman Osborn) <span><i class="bi bi-chevron-double-right"></i></span></b> Um dos inimigos mais perigosos e pessoais do Homem-Aranha.</li>
+
+                                <li><b>Doutor Octopus <span><i class="bi bi-chevron-double-right"></i></span></b> Cientista brilhante com braços mecânicos. Já chegou a trocar de corpo com Peter.</li>
+
+                                <li><b>Venom (Eddie Brock) <span><i class="bi bi-chevron-double-right"></i></span></b> Simbionte que se alimenta do ódio e conhece todos os segredos de Peter.</li>
+
+                                <li><b>Homem-Areia, Lagarto, Abutre, Rino, Shocker, Mysterio <span><i class="bi bi-chevron-double-right"></i></span></b> Vilões clássicos que sempre dão trabalho ao Aranha.</li>
+
+                                 <li><b>Sexteto Sinistro <span><i class="bi bi-chevron-double-right"></i></span></b> Aliança entre diversos vilões para derrotar o Homem-Aranha.</li>
+
+                            </ul>
+                    </section>
+
+                    <section id="filmes" class="conteudo-sobre">
+                        <h1>Principais Vilões</h1>
+
+                        <ul>
+                            <li><b>Trilogia de Sam Raimi (Tobey Maguire) <span><i class="bi bi-chevron-double-right"></i></span></b>
+                                <ul>
+                                    <li>Homem-Aranha (2002)</li>
+                                    <li>Homem-Aranha 2 (2004)</li>
+                                    <li>Homem-Aranha 3 (2007)</li>
+                                </ul>
+                            </li>
+
+                            <li><b>Série "O Espetacular Homem-Aranha" (Andrew Garfield) <span><i class="bi bi-chevron-double-right"></i></span></b>
+                                <ul>
+                                    <li>O Espetacular Homem-Aranha (2012)</li>
+                                    <li>O Espetacular Homem-Aranha 2: A Ameaça de Electro (2014)</li>
+                                </ul>
+                            </li>
+
+                            <li><b>Universo Cinematográfico Marvel (Tom Holland) <span><i class="bi bi-chevron-double-right"></i></span></b>
+                                <ul>
+                                    <li>Capitão América: Guerra Civil (2016) – estreia de Peter Parker no MCU</li>
+                                    <li>Homem-Aranha: De Volta ao Lar (2017)</li>
+                                    <li>Vingadores: Guerra Infinita (2018)</li>
+                                    <li>Vingadores: Ultimato (2019)</li>
+                                    <li>Homem-Aranha: Longe de Casa (2019)</li>
+                                    <li>Homem-Aranha: Sem Volta Para Casa (2021)</li>
+                                </ul>
+                            </li>
+
+                            <li><b>Filmes Animados (Miles Morales e o Multiverso) <span><i class="bi bi-chevron-double-right"></i></span></b>
+                                <ul>
+                                    <li>Homem-Aranha no Aranhaverso (2018)</li>
+                                    <li>Homem-Aranha: Através do Aranhaverso (2023)</li>
+                                    <li>Homem-Aranha: Além do Aranhaverso (a ser lançado)</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section id="multiverso" class="conteudo-sobre">
+                        <h1>Filmes e Multiversos</h1>
+
+                            <ul>
+                                <li><b>Trilogia de Sam Raimi (2002–2007) <span><i class="bi bi-chevron-double-right"></i></span></b> Estrelada por Tobey Maguire, marcou uma geração.</li>
+
+                                <li><b>O Espetacular Homem-Aranha (2012–2014) <span><i class="bi bi-chevron-double-right"></i></span></b> Com Andrew Garfield, trouxe um Peter mais moderno e ágil.</li>
+
+                                <li><b>Universo MCU (2016–presente) <span><i class="bi bi-chevron-double-right"></i></span></b> Tom Holland interpreta o Aranha integrado ao universo dos Vingadores.</li>
+
+                                <li><b>Aranhaverso (animações) <span><i class="bi bi-chevron-double-right"></i></span></b> Filmes como "Homem-Aranha no Aranhaverso" expandem o multiverso com Miles Morales e versões alternativas incríveis.</li>
+
+                                <li><b>Spider-Man: No Way Home <span><i class="bi bi-chevron-double-right"></i></span></b> Reunião épica dos três Homens-Aranha no cinema, explorando o multiverso de forma direta.</li>
+                            </ul>
+                    </section>
+
+
+                    <img class="delay0 hidden" src="images/homem-aranha-h-p.png" alt="homem-aranha-png">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TOBET MAGUIRE -->
+
+        <section id="tobey-maguire" class="tela-tobey">
+
+            <img class="tobey-fundo" src="images/img-fundo-fundo2.png" alt="3-miranhas-fundo">
+
+            <aside class="menu-topo-tobey">
+                <button class="delay4 hidden" onclick="mostrarConteudo('tobey-biografia')">Tobey Maguire</button>
+                <button class="delay5 hidden" onclick="mostrarConteudo('tobey-origem')">Tobey - Origem</button>
+                <button class="delay6 hidden" onclick="mostrarConteudo('tobey-aracnico')">Tobey - Homem-Aranha</button>
+                <button class="delay7 hidden" onclick="mostrarConteudo('tobey-filmes')">Tobey - Filmes Famosos</button>
+            </aside>
+
+            <div class="container-tobey delay13 hidden">
+
+                <div class="tudo-sobre-tobey">
+
+                    <div class="sobre-tobey">
+
+                        <section class="conteudo-sobre ativo tobey-maguire-gap" id="tobey-biografia">
+
+                            <div class="titulo">
+                                <h1>Tobey Maguire – O Primeiro Homem-Aranha do Cinema</h1>
+                            </div>
+
+                            <ul>
+                                <li><b>Nome completo <span><i class="bi bi-chevron-double-right"></i></span></b> Tobias Vincent Maguire</li>
+                                <li><b>Data de nascimento <span><i class="bi bi-chevron-double-right"></i></span></b> 27 de junho de 1975</li>
+                                <li><b>Profissão <span><i class="bi bi-chevron-double-right"></i></span></b> Ator e produtor de cinema</li>
+                                <li><b>Início de carreira <span><i class="bi bi-chevron-double-right"></i></span></b>Atuou em comerciais e pequenas produções nos anos 90. Ficou famoso com "Regras da Vida" (1999).</li>
+                            </ul>
+
+                        </section>
+
+                        <section class="conteudo-sobre tobey-maguire-gap" id="tobey-origem">
+
+                            <h1>Origem e Estilo de Atuação</h1>
+
+                            <ul>
+
+                                <li><b>Início como Peter Parker <span><i class="bi bi-chevron-double-right"></i></span></b> Foi escolhido por Sam Raimi para viver o Aranha clássico em 2002.</li>
+                                <li><b>Estilo do personagem <span><i class="bi bi-chevron-double-right"></i></span></b> Nerd, tímido, e com grande carga emocional. Representou o lado mais humano do herói.</li>
+
+                            </ul>
+
+                        </section>
+
+                        <section class="conteudo-sobre tobey-maguire-gap" id="tobey-aracnico">
+
+                            <h1>Homem-Aranha nos Filmes</h1>
+
+                            <ul>
+                                <li><b>Homem-Aranha (2002)</b> – Contra o Duende Verde.</li>
+                                <li><b>Homem-Aranha 2 (2004)</b> – Contra o Dr. Octopus.</li>
+                                <li><b>Homem-Aranha 3 (2007)</b> – Simbionte, Venom e conflitos internos.</li>
+                                <li><b>Sem Volta Para Casa (2021)</b> – Retorno épico ao lado de outros Aranhas.</li>
+                            </ul>
+
+                        </section>
+
+                        <section class="conteudo-sobre tobey-maguire-gap" id="tobey-filmes">
+
+                            <h1>Outros Filmes de Destaque</h1>
+
+                            <ul>
+
+                                <li><b>O Grande Gatsby (2013)</b> – Ao lado de Leonardo DiCaprio.</li>
+                                <li><b>Entre Irmãos (2009)</b> – Indicado ao Globo de Ouro.</li>
+                                <li><b>Pawn Sacrifice (2014)</b> – Como o enxadrista Bobby Fischer.</li>
+
+                            </ul>
+
+                        </section>
+
+                    </div>
+
+                </div>
+
+                <img class="delay0 hidden" src="images/tobey2.png" alt="Tobey Maguire Homem-Aranha">
+
+            </div>
+
+        </section>
+
+        <!-- TOBEY MAGUIRE -->
+
+
+        <!-- ANDREW GARFIELD -->
+
+        <section id="andrew-garfield" class="tela-andrew">
+            
+            <img class="andrew-fundo" src="images/img-fundo-fundo2.png" alt="3-miranhas-fundo">
+
+            <aside class="menu-topo-andrew">
+                <button class="delay4 hidden" onclick="mostrarConteudo('andrew-biografia')">Andrew Garfield</button>
+                <button class="delay5 hidden" onclick="mostrarConteudo('andrew-origem')">Andrew - Origem</button>
+                <button class="delay6 hidden" onclick="mostrarConteudo('andrew-aracnico')">Andrew - Homem-Aranha</button>
+                <button class="delay7 hidden" onclick="mostrarConteudo('andrew-filmes')">Andrew - Filmes Famosos</button>
+            </aside>
+
+            <div class="container-andrew delay13 hidden">
+
+                <div class="tudo-sobre-andrew">
+
+                    <div class="sobre-andrew">
+
+                        <section class="conteudo-sobre ativo andrew-garfield-gap" id="andrew-biografia">
+
+                            <div class="titulo">
+                                <h1>Andrew Garfield – O Espetacular Homem-Aranha</h1>
+                            </div>
+
+                            <ul>
+                                <li><b>Nome completo <span><i class="bi bi-chevron-double-right"></i></span></b> Andrew Russell Garfield</li>
+                                <li><b>Data de nascimento <span><i class="bi bi-chevron-double-right"></i></span></b> 20 de agosto de 1983</li>
+                                <li><b>Profissão <span><i class="bi bi-chevron-double-right"></i></span></b> Ator</li>
+                                <li><b>Início de carreira <span><i class="bi bi-chevron-double-right"></i></span></b> Estreou na TV britânica no início dos anos 2000 e ganhou destaque em "Boy A" (2007).</li>
+                            </ul>
+
+                        </section>
+
+                        <section class="conteudo-sobre andrew-garfield-gap" id="andrew-origem">
+
+                            <h1>Origem e Estilo de Atuação</h1>
+
+                            <ul>
+                                <li><b>Início como Peter Parker <span><i class="bi bi-chevron-double-right"></i></span></b> Foi escolhido                       para viver o herói no reboot "O Espetacular Homem-Aranha" (2012), dirigido por Marc Webb.</li>
+                                <li><b>Estilo do personagem <span><i class="bi bi-chevron-double-right"></i></span></b> Mais descontraído e                         sarcástico, com um Peter Parker mais moderno e emocionalmente vulnerável.</li>
+                            </ul>
+
+                        </section>
+
+                        <section class="conteudo-sobre andrew-garfield-gap" id="andrew-aracnico">
+                        
+                            <h1>Homem-Aranha nos Filmes</h1>
+                        
+                            <ul>
+                                <li><b>O Espetacular Homem-Aranha (2012)</b> – Contra o Lagarto.</li>
+                                <li><b>O Espetacular Homem-Aranha 2 (2014)</b> – Contra Electro, Duende Verde e Rino.</li>
+                                <li><b>Sem Volta Para Casa (2021)</b> – Retorno emocionante, explorando a dor e redenção do personagem.</li>
+                            </ul>
+                        
+                        </section>
+
+                        <section class="conteudo-sobre andrew-garfield-gap" id="andrew-filmes">
+                        
+                            <h1>Outros Filmes de Destaque</h1>
+                        
+                            <ul>
+                                <li><b>A Rede Social (2010)</b> – Indicado ao Globo de Ouro.</li>
+                                <li><b>Até o Último Homem (2016)</b> – Indicado ao Oscar de Melhor Ator.</li>
+                                <li><b>Tic, Tic... Boom! (2021)</b> – Indicado ao Oscar de Melhor Ator.</li>
+                            </ul>
+                        
+                        </section>
+                    </div>
+
+                </div>
+
+                <img class="delay0 hidden" src="images/andrew.png" alt="Andrew Garfield Homem-Aranha">
+
+            </div>
+
+        </section>
+
+        <!-- ANDREW GARFIELD -->
+
+
+        <!-- TOM HOLLAND -->
+
+        <section id="tom-holland" class="tela-tom">
+            <img class="andrew-fundo" src="images/img-fundo-fundo2.png" alt="3-miranhas-fundo">
+
+            <aside class="menu-topo-tom">
+                <button class="delay4 hidden" onclick="mostrarConteudo('tom-biografia')">Tom Holland</button>
+                <button class="delay5 hidden" onclick="mostrarConteudo('tom-origem')">Tom - Origem</button>
+                <button class="delay6 hidden" onclick="mostrarConteudo('tom-aracnico')">Tom - Homem-Aranha</button>
+                <button class="delay7 hidden" onclick="mostrarConteudo('tom-filmes')">Tom - Filmes Famosos</button>
+            </aside>
+
+            <div class="container-tom delay13 hidden">
+
+                <div class="tudo-sobre-tom">
+
+                    <div class="sobre-tom">
+
+                        <section class="conteudo-sobre ativo tom-holland-gap" id="tom-biografia">
+
+                            <div class="titulo">
+                                <h1>Tom Holland – O Jovem e Ágil Homem-Aranha</h1>
+                            </div>
+                        
+                            <ul>
+                                <li><b>Nome completo <span><i class="bi bi-chevron-double-right"></i></span></b> Thomas Stanley Holland</li>
+                                <li><b>Data de nascimento <span><i class="bi bi-chevron-double-right"></i></span></b>                       1º de junho de 1996</li>
+                                <li><b>Profissão <span><i class="bi bi-chevron-double-right"></i></span></b> Ator e dançarino</li>
+                                <li><b>Início de carreira <span><i class="bi bi-chevron-double-right"></i></span></b>                       Começou no teatro com o musical "Billy Elliot" em 2008 e ganhou destaque com filmes independentes antes de se tornar Homem-Aranha.</li>
+                            </ul>
+
+                        </section>
+
+                        <section class="conteudo-sobre tom-holland-gap" id="tom-origem">
+                        
+                            <h1>Origem e Estilo de Atuação</h1>
+                        
+                            <ul>
+                                <li><b>Início como Peter Parker<span><i class="bi bi-chevron-double-right"></i></span></b> Foi escalado para o papel no Universo Cinematográfico Marvel, estreando em "Capitão América: Guerra Civil" (2016) antes de ganhar seu próprio filme.</li>
+                                <li><b>Estilo do personagem <span><i class="bi bi-chevron-double-right"></i></span></b> Jovem, engraçado e cheio de energia, com uma interpretação mais leve e próxima daidade do personagem nos quadrinhos.</li>
+                            </ul>
+                        
+                        </section>
+
+                        <section class="conteudo-sobre tom-holland-gap" id="tom-aracnico">
+                        
+                            <h1>Homem-Aranha nos Filmes</h1>
+                        
+                            <ul>
+                                <li><b>Homem-Aranha: De Volta ao Lar (2017)</b> – Peter Parker lida com a vida de estudante e vilão Abutre.</li>
+                                <li><b>Homem-Aranha: Longe de Casa (2019)</b> – Viagem pela Europa e confronto com Mysterio.</li>
+                                <li><b>Homem-Aranha: Sem Volta Para Casa (2021)</b> – Multiverso, encontro com outros                          Homens-Aranha e grandes desafios.</li>
+                            </ul>
+                        
+                        </section>
+
+                        <section class="conteudo-sobre tom-holland-gap" id="tom-filmes">
+                        
+                            <h1>Outros Filmes de Destaque</h1>
+                        
+                            <ul>
+                                <li><b>O Impossível (2012)</b> – Drama baseado em desastre natural.</li>
+                                <li><b>Vizinhos (2014)</b> – Comédia adolescente.</li>
+                                <li><b>Uncharted: Fora do Mapa (2022)</b> – Filme de aventura baseado em videogame.</li>
+                            </ul>
+                        
+                        </section>
+                        
+                    </div>
+
+                </div>
+
+                <img class="delay0 hidden" src="images/tom3.png" alt="Tom Holland Homem-Aranha">
+
+            </div>
+
+        </section>
+        
+        <!-- TOM HOLLAND -->
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

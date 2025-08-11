@@ -1,0 +1,816 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    background-color: black;
+}
+
+.menu-lateral {
+    width: 250px;
+    height: 100vh; 
+    background-color: #111;
+}
+
+.nav-lateral {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    height: 100%; 
+    padding: 20px 0;
+}
+
+.card {
+    position: relative;
+    border: none;
+    padding: 0;
+    background: none;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.card img {
+    display: block;
+    width: 10vw;
+    height: 500px;
+    object-fit: cover;
+    object-position: top;
+    max-width: 200px;
+    max-height: 120px;
+    filter: brightness(0.4);
+    border-radius: 10px;
+    transition: filter 0.3s ease-in-out;
+}
+
+.card img:hover {
+    filter: brightness(0.9);
+}
+
+.card .nome {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* MAIN */
+
+h5{
+    color: white;
+}
+
+.container-telas {
+    flex: 1;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.container-telas img{
+    object-fit: cover;
+}
+
+.tela {
+    display: none;
+    width: 100%;
+    height: 100vh;
+}
+
+.tela img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tela{
+    display: none;
+}
+
+.tela.ativa{
+    display: block;
+}
+
+#inicio:not(.ativa) .img-inicio,
+#inicio:not(.ativa) .tela-inicial {
+  display: none !important;
+}
+
+
+/* IMAGENS DE FUNDO */
+
+.img-inicio{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.3);
+}
+
+.img-historia{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.09);
+}
+
+.tobey-fundo{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.25);
+}
+
+.andrew-fundo{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.25);
+}
+
+.tom-fundo{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.25);
+}
+
+/* IMAGENS DE FUNDO */
+
+/* ARANHAS TELA INICIO */
+
+.inicio{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tela-inicial {
+    position: absolute;
+    /* top: 35%; */
+    /* left: 15%; */
+    width: 100%;
+    /* transform: translate(-50%, -50%); */
+    text-align: center;
+    color: white;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    /* background-color: yellow; */
+}
+
+.tela-inicial img {
+    width: 250px;
+    height: 300px;
+    object-fit: contain;
+    border-radius: 20px;
+    filter: drop-shadow( 1px 0px 3px white);
+}
+
+/* ARANHAS TELA INICIO */
+
+/* ANIMAÇÃO */
+
+.hidden{
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateX(100px);
+    transition: all 1.5s ease;
+}
+
+.show{
+    opacity: 1;
+    filter: blur(0);
+    transform: translateX(0);
+}
+
+.delay0{
+    transition-delay: 1.5s;
+}
+
+
+/* ANIMAÇÃO  TELA INICIAL 3 ARANHAS*/
+
+.delay1{
+    transition-delay: 0.2s;
+}
+
+.delay2{
+    transition-delay: 0.6s;
+}
+
+.delay3{
+    transition-delay: 1s;
+}
+
+/* ANIMAÇÃO  TELA INICIAL 3 ARANHAS*/
+
+/* ANIMAÇÃO DE ENTRADA PERSONAGEM/HISTORIA */
+
+.delay4{
+    transition-delay: 0.2s;
+}
+
+.delay5{
+    transition-delay: 0.4s;
+}
+
+.delay6{
+    transition-delay: 0.6s;
+}
+
+.delay7{
+    transition-delay: 0.8s;
+}
+
+.delay8{
+    transition-delay: 1s;
+}
+
+.delay9{
+    transition-delay: 1.2s;
+}
+
+.delay10{
+    transition-delay: 1.4s;
+}
+
+.delay11{
+    transition-delay: 1.6s;
+}
+
+.delay12{
+    transition-delay: 1.8s;
+}
+
+.delay13{
+    transition-delay: 0.5s;
+}
+
+/* .delay14{
+    transition-delay: 1s;
+} */
+
+/* .delay15{
+    transition-delay: 1s;
+} */
+
+/* .delay16{
+    transition-delay: 1s;
+} */
+
+/* .delay17{
+    transition-delay: 1s;
+} */
+
+/* ANIMAÇÃO DE ENTRADA PERSONAGEM/HISTORIA */
+
+
+/* TELA PERSONAGEM/HISTORIA */
+
+.tela{
+    display: none;
+}
+
+.tela.ativa{
+    display: block;
+}
+
+.sobre {
+    margin-top: 100px;
+    color: white;
+    width: 50vw;
+    width: 100vw;
+    max-width: 1500px;
+    min-width: 300px;
+    height: 600px;
+    line-height: 1.5;
+    border-left: 2px solid blue;
+    border-radius: 20px 0 0 20px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.sobre h1{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 5px;
+    font-size: 2rem;
+}
+
+.sobre p{
+    padding: 10px;
+    font-size: 1.2rem;
+}
+
+.sobre img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin-top: 20px;
+}
+
+.conteudo-sobre {
+    display: none;
+}
+
+.conteudo-sobre.ativo {
+    display: block;
+}
+
+.menu-lateral-historia button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 10px;
+    text-align: left;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.menu-lateral-historia button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: filter 0.3s ease-in-out;
+}
+
+.menu-lateral-historia button:hover {
+    filter: brightness(0.9);
+}
+
+.container-historia{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.conteudo-historia{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    height: 450px;
+}
+
+.conteudo-historia ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.conteudo-historia ul li b{
+    font-size: 1.5rem;
+    text-decoration: underline;
+}
+
+.conteudo-historia ul li{
+    font-size: 1.09rem;
+    width: 800px;
+}
+
+.menu-lateral-historia {
+    gap: 15px;
+    padding: 10px;
+}
+
+/* .conteudo-sobre{
+} */
+
+.titulo {
+    margin: 0 5px 20px 0;
+    margin-top: 0;
+    width: 400px;
+}
+
+.conteudo-sobre ul{
+    width: 800px;
+}
+
+.conteudo-sobre ul li{
+    font-size: 1rem;
+    line-height: 2;
+    text-transform: uppercase;
+}
+
+.conteudo-sobre ul li b{
+    font-size: 1.2rem;
+    text-decoration: underline;
+}
+
+/* TELA PERSONAGEM/HISTORIA */
+
+
+/* TOBEY MAGUIRE - TELA */
+
+.tela-tobey {
+    display: none;
+}
+
+.tela-tobey.ativa {
+    display: block;
+}
+
+.tela-tobey .menu-topo-tobey {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.tela-tobey .menu-topo-tobey {
+    gap: 15px;
+    padding: 10px;
+}
+
+.tela-tobey .menu-topo-tobey button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.tela-tobey .menu-topo-tobey button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    filter: brightness(0.9);
+    transition: 0.3s ease-in-out;
+}
+
+.container-tobey {
+    margin-top: 100px;
+    color: white;
+    width: 100%;
+    max-width: 1616px;
+    min-width: 300px;
+    height: 600px;
+    line-height: 1.5;
+    border-left: 2px solid red;
+    border-radius: 20px 0 0 20px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.container-tobey img {
+    width: 30vw;
+    height: auto;
+}
+
+.sobre-tobey ul {
+    margin-left: 20px;
+}
+
+
+.sobre-tobey h1{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 5px;
+    font-size: 2rem;
+}
+
+.sobre-tobey p{
+    padding: 10px;
+    font-size: 1.2rem;
+}
+
+
+.sobre-tobey img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin-top: 20px;
+    background-color: red;
+}
+
+.origem-tobey {
+    display: flex;
+    flex-direction: column; 
+    gap: 200px;
+}
+
+.origem-tobey ul {
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+.tobey-maguire-gap {
+    gap: 30px;
+    padding: 20px;
+    color: white;
+}
+
+.tobey-maguire-gap  h1{
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.tobey-maguire-gap  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 0; 
+    padding-left: 20px;
+}
+
+/* TELA TOBEY MAGUIRE */
+
+
+/* TELA ANDREW GARFIELD */
+
+.tela-andrew {
+    display: none;
+}
+
+.tela-andrew.ativa {
+    display: block;
+}
+
+.tela-andrew .menu-topo-andrew {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.tela-andrew .menu-topo-andrew {
+    gap: 15px;
+    padding: 10px;
+}
+
+.tela-andrew .menu-topo-andrew button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.tela-andrew .menu-topo-andrew button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    filter: brightness(0.9);
+    transition: 0.3s ease-in-out;
+}
+
+.container-andrew {
+    margin-top: 100px;
+    color: white;
+    width: 100%;
+    max-width: 1616px;
+    min-width: 300px;
+    height: 600px;
+    line-height: 1.5;
+    border-left: 2px solid red;
+    border-radius: 20px 0 0 20px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.container-andrew img {
+    width: 20vw;
+    height: auto;
+}
+
+.sobre-andrew ul {
+    margin-left: 20px;
+}
+
+.sobre-andrew h1{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 5px;
+    font-size: 2rem;
+}
+
+.sobre-andrew p{
+    padding: 10px;
+    font-size: 1.2rem;
+}
+
+
+.sobre-andrew img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin-top: 20px;
+    background-color: red;
+}
+
+.origem-andrew {
+    display: flex;
+    flex-direction: column; 
+    gap: 200px;
+}
+
+.origem-andrew ul {
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+.andrew-garfield-gap {
+    gap: 30px;
+    padding: 20px;
+    color: white;
+}
+
+.andrew-garfield-gap h1{
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.andrew-garfield-gap ul {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 0; 
+    padding-left: 20px;
+}
+
+/* TELA ANDREW GARFIELD */
+
+
+/* TELA TOM HOLLAND */
+
+.tela-tom {
+    display: none;
+}
+
+.tela-tom.ativa {
+    display: block;
+}
+
+.tela-tom .menu-topo-tom {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.tela-tom .menu-topo-tom {
+    gap: 15px;
+    padding: 10px;
+}
+
+.tela-tom .menu-topo-tom button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.tela-tom .menu-topo-tom button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    filter: brightness(0.9);
+    transition: 0.3s ease-in-out;
+}
+
+.container-tom {
+    margin-top: 100px;
+    color: white;
+    width: 100%;
+    max-width: 1616px;
+    min-width: 300px;
+    height: 600px;
+    line-height: 1.5;
+    border-left: 2px solid red;
+    border-radius: 20px 0 0 20px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.container-tom img {
+    width: 30vw;
+    height: auto;
+    object-fit: cover;
+}
+
+.sobre-tom ul {
+    margin-left: 20px;
+}
+
+.sobre-tom h1{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 5px;
+    font-size: 2rem;
+}
+
+.sobre-tom p{
+    padding: 10px;
+    font-size: 1.2rem;
+}
+
+
+.sobre-tom img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin-top: 20px;
+    background-color: red;
+}
+
+.origem-tom {
+    display: flex;
+    flex-direction: column; 
+    gap: 200px;
+}
+
+.origem-tom ul {
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+.tom-holland-gap {
+    gap: 30px;
+    padding: 20px;
+    color: white;
+}
+
+.tom-holland-gap h1{
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.tom-holland-gap ul {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 0; 
+    padding-left: 20px;
+}
+
+/* TELA TOM HOLLAND */
+
+
